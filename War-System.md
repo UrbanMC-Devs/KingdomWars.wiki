@@ -22,6 +22,4 @@ The second way is by killing the opposing side a certain amount of times. The fi
 
 ### Rewards and Losses
 Once a war has finished with a winner and losers, the winner will receive a configured amount of money and townblocks, and the loser will lose a configured amount of money and townblocks. However, there is some complexity there. The amount of townblocks the winner wins is dependent on whether they have already reached the configured maximum amount of townblocks they can win. Furthermore, it also depends on how many townblocks the loser can lose. If the loser has already lost the maximum amount of townblocks, then the winner will not win any. If the loser cannot afford to lose all the townblocks specified, then they will only lose the amount of townblocks up the configured minimum, and the winner will only win a proportional amount of townblocks to what the loser lost.
-An important thing to note is that money recie
-***
-ved/lost is not proportional. If the losing nation cannot afford the cost of losing, then their nation will automatically be disbanded.
+An important thing to note is that money recieved/lost is not proportional. If the losing nation cannot afford the cost of losing, then their nation will automatically be disbanded.
